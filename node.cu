@@ -1,6 +1,7 @@
 #include <cstdio>
 #include <cuda_runtime.h>
-#include "helper.cu"
+#include "helper.hpp"
+
 
 #define CUDA_CHECK(call)                                                     \
     do {                                                                     \
